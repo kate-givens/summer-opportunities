@@ -3028,7 +3028,7 @@
   },
   {
     "title": "Project Echo Entrepreneurial Program - Project Echo",
-    "summary": "Project Echo’s entrepreneurial program challenges teams of high school students to develop business plans and pitch them to industry professionals  providing mentorship and feedback through an online curriculum and culminating in a competition.",
+    "summary": "Start-Up Summer School (Project ECHO) is a school-based entrepreneurship program where students work in small groups to develop a real business idea, building skills in leadership, research, prototyping, and marketing. It is delivered through a school's curriculum rather than individual enrollment, and culminates in a pitch showcase to judges.",
     "location": "Los Angeles CA or Online",
     "category": [
       "Business",
@@ -3037,7 +3037,7 @@
     "format": [
       "Program/Camp"
     ],
-    "eligibility": "High school students",
+    "eligibility": "Offered through participating schools, not individual student enrollment; for middle and high school students whose school participates.",
     "dueDate": "Not yet announced",
     "website": "https://www.projectecho.org/programs?gclid=CjwKCAiA55mPBhBOEiwANmzoQhE1lp2e3tY_CIN62p0NmPz_3Yo466gCNxGEe6Spws0CbqNA2C56ihoC6wcQAvD_BwE",
     "region": [
@@ -3519,7 +3519,7 @@
   },
   {
     "title": "Electrify Tech Camp - University of Michigan",
-    "summary": "The University of Michigan’s Electrify Tech Camp series offers non-residential  week-long engineering camps covering topics like nanotechnology  quantum mechanics  laser and plasma science  and electric vehicle power. Students learn through hands-on projects and lectures led by U-M faculty and can join interest lists for the 2026 sessions",
+    "summary": "The University of Michigan's Electrify Tech Camp series offers non-residential, week-long engineering camps covering topics like nanotechnology, quantum mechanics, laser and plasma science, and electric vehicle power. Students learn through hands-on projects and lectures led by U-M faculty.",
     "location": "Ann Arbor, MI",
     "category": [
       "Engineering",
@@ -4127,7 +4127,7 @@
   },
   {
     "title": "AI4ALL - Stanford",
-    "summary": "Stanford AI4ALL is a three-week program introducing high school students to artificial intelligence through lectures  hands-on projects and mentorship. The program aims to increase diversity in the field by focusing on students from underrepresented backgrounds.",
+    "summary": "Stanford AI4ALL is a two-week program, offered in online or residential formats, introducing high school students to artificial intelligence through lectures, hands-on research projects, and mentorship from Stanford faculty and graduate students. The program focuses on broadening participation in AI among students from underrepresented backgrounds.",
     "location": "Stanford CA or Virtual",
     "category": [
       "Computer Science",
@@ -4137,8 +4137,8 @@
     "format": [
       "Program/Camp"
     ],
-    "eligibility": "Current 9th grade students (must be ages 14-16 during program); no prior AI or programming experience required; requires prior-year transcript/progress report and a teacher recommendation from a math or science teacher",
-    "dueDate": "Applications Open: Mid-December; Deadline: TBD",
+    "eligibility": "Open to current 9th grade students with no prior AI or programming experience required; age requirements vary slightly between the online and residential tracks (approximately ages 13-16).",
+    "dueDate": "Applications Open: Mid-December; Deadline: Feb 1",
     "website": "https://ai4all.spcs.stanford.edu/",
     "region": [
       "Virtual"
@@ -5196,7 +5196,7 @@
       "Program/Camp"
     ],
     "eligibility": "Rising high school seniors (no higher than 11th grade at time of application); must reside in and attend high school in the US for duration of program; requires completion of an online prerequisite course and a teacher/mentor recommendation",
-    "dueDate": "Not yet announced",
+    "dueDate": "Applications Open: Feb 1; Deadline: TBD",
     "website": "https://bwsi.mit.edu/",
     "region": [
       "East Coast"
