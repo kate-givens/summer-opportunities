@@ -2439,23 +2439,6 @@
     ]
   },
   {
-    "title": "Horizon",
-    "summary": "Horizon Academic Research Program is a selective online research program where gifted high school students conduct undergraduate level research with faculty mentors; participants develop original projects and scholarly papers",
-    "location": "Virtual",
-    "category": [
-      "Various Subjects"
-    ],
-    "format": [
-      "Research"
-    ],
-    "eligibility": "Grades 9-12 (most accepted students in grade 10 or 11); GPA 3.67 unweighted or equivalent; demonstrated interest/achievement in subject area; some courses have prerequisites (e.g. AP Chemistry, AP Calculus AB, prior coding experience)",
-    "dueDate": "Not yet announced",
-    "website": "https://www.horizoninspires.com/",
-    "region": [
-      "Virtual"
-    ]
-  },
-  {
     "title": "GeneLab - NASA",
     "summary": "GeneLab for High Schools is a 12 week virtual program where students learn to analyze spaceflight genomics data and conduct research projects with NASA scientists; the program provides on demand training and culminates in presentations",
     "location": "Virtual",
@@ -3027,9 +3010,9 @@
     ]
   },
   {
-    "title": "Project Echo Entrepreneurial Program - Project Echo",
+    "title": "Start-Up Summer - Project Echo",
     "summary": "Start-Up Summer School (Project ECHO) is a school-based entrepreneurship program where students work in small groups to develop a real business idea, building skills in leadership, research, prototyping, and marketing. It is delivered through a school's curriculum rather than individual enrollment, and culminates in a pitch showcase to judges.",
-    "location": "Los Angeles CA or Online",
+    "location": "Online",
     "category": [
       "Business",
       "Leadership"
@@ -3037,9 +3020,9 @@
     "format": [
       "Program/Camp"
     ],
-    "eligibility": "Offered through participating schools, not individual student enrollment; for middle and high school students whose school participates.",
+    "eligibility": "",
     "dueDate": "Not yet announced",
-    "website": "https://www.projectecho.org/programs?gclid=CjwKCAiA55mPBhBOEiwANmzoQhE1lp2e3tY_CIN62p0NmPz_3Yo466gCNxGEe6Spws0CbqNA2C56ihoC6wcQAvD_BwE",
+    "website": "https://www.projectecho.org/startupsummer",
     "region": [
       "Virtual"
     ]
@@ -4007,7 +3990,7 @@
       "Program/Camp"
     ],
     "eligibility": "High school students with strong STEM aptitude and entrepreneurial interest, admitted via application and interview; a visa/residency restriction applies only to program scholarships, not to general admission.",
-    "dueDate": "Not yet announced",
+    "dueDate": "Early Deadline: Jan 31; Regular: March 15",
     "website": "https://www.ucigati.org/beam",
     "region": [
       "West"
@@ -5195,7 +5178,7 @@
     "format": [
       "Program/Camp"
     ],
-    "eligibility": "Rising high school seniors (no higher than 11th grade at time of application); must reside in and attend high school in the US for duration of program; requires completion of an online prerequisite course and a teacher/mentor recommendation",
+    "eligibility": "Rising high school seniors; requires completion of an online prerequisite course and a teacher/mentor recommendation",
     "dueDate": "Applications Open: Feb 1; Deadline: TBD",
     "website": "https://bwsi.mit.edu/",
     "region": [
